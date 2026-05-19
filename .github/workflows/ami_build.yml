@@ -1,3 +1,4 @@
+# test02_packer/.github/workflows/ami_build.yml
 name: "Packer AMI 만들기"
 on:
   push:
