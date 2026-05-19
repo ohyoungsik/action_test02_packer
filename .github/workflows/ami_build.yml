@@ -5,7 +5,7 @@ on:
       - main
     paths:
       - "packer/**"
-    workflow_dispatch # 원할때 수동으로 실행할 수 있ㄷ록 하는 옵션    
+  workflow_dispatch  # 원할때 수동으로 실행할 수 있ㄷ록 하는 옵션    
 jobs:
   packer-build:
     runs-on: ubuntu-latest
